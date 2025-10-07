@@ -1,0 +1,45 @@
+# S&P 500 Companies CIK List (Top 50 by market cap)
+# Format: CIK (10 digits)
+# Lines starting with # are ignored
+
+# Tech Giants
+0000320193  # Apple Inc
+0000789019  # Microsoft Corp
+0001652044  # Alphabet (Google)
+0001018724  # Amazon
+0001045810  # NVIDIA
+0001326801  # Meta (Facebook)
+0001318605  # Tesla
+0001267238  # Berkshire Hathaway
+
+# Finance
+0000019617  # JPMorgan Chase
+0000036104  # Bank of America
+0000070858  # Visa
+0001403161  # Mastercard
+0000831001  # Wells Fargo
+
+# Healthcare
+0000078003  # Johnson & Johnson
+0000014272  # UnitedHealth Group
+0000064803  # Pfizer
+0001090872  # Eli Lilly
+
+# Energy
+0000034088  # Exxon Mobil
+0000093410  # Chevron
+
+# Consumer
+0000021344  # Coca-Cola
+0000080424  # Procter & Gamble
+0000104169  # Walmart
+0000320187  # Home Depot
+0000051143  # IBM
+
+# Industrials
+0000040545  # General Electric
+0000018230  # Caterpillar
+0000012927  # Boeing
+0001744489  # Lockheed Martin
+
+# Add more as needed...

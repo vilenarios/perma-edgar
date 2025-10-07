@@ -1,0 +1,64 @@
+{
+  "name": "edgar-arweave-scraper",
+  "version": "1.0.0",
+  "description": "SEC EDGAR database scraper with Arweave storage integration",
+  "main": "dist/index.js",
+  "bin": {
+    "edgar-scraper": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "scrape": "tsx src/cli.ts scrape",
+    "scrape:full": "tsx src/cli.ts scrape --full",
+    "scrape:incremental": "tsx src/cli.ts scrape --incremental",
+    "stats": "tsx src/cli.ts stats",
+    "search": "tsx src/cli.ts search",
+    "retry": "tsx src/cli.ts retry",
+    "config": "tsx src/cli.ts config",
+    "test": "jest",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "SEC",
+    "EDGAR",
+    "scraper",
+    "arweave",
+    "blockchain",
+    "archival"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "arweave": "^1.14.4",
+    "axios": "^1.6.5",
+    "chalk": "^4.1.2",
+    "cheerio": "^1.0.0-rc.12",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "duckdb": "^1.1.3",
+    "node-cron": "^3.0.3",
+    "p-queue": "^8.0.1",
+    "unzipper": "^0.10.14",
+    "winston": "^3.11.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.11.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/unzipper": "^0.10.9",
+    "@typescript-eslint/eslint-plugin": "^6.18.1",
+    "@typescript-eslint/parser": "^6.18.1",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
